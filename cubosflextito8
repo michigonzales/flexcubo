@@ -1,0 +1,74 @@
+/*este es el codigo para el css*/
+
+
+body {
+  background-color: gray;
+}
+/*activamos el contenedor flexbox*/
+.contenedor-flex{
+  border: 1px solid black;
+  background: #ccc;
+  padding: 20px;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-content: center;
+  height: 600px;
+}
+.caja{
+  border: 1px solid rgb(63, 62, 62);
+  width: 150px;
+  height: 150px;
+  margin: 10px;
+  color: white;
+  text-align: center;
+}
+.c1{
+  background-color: lightblue;
+  order:1;
+  flex-grow: 1;
+  flex-basis: 50%;
+}
+
+.c2{
+  background-color: lightcoral;
+  order:3;
+   flex-grow: 5;
+}
+
+.c3{
+  background-color: lightgreen;
+  order:2;
+  flex-grow: 1;
+}
+
+
+/*este es codigo para html*/
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usando Flexbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Flexbox</h1>
+  <section class="contenedor-flex">
+  <div class="caja c1">
+   Caja 1
+</div>
+
+<div class="caja c2">
+  Caja 2
+</div>
+
+<div class="caja c3">
+  Caja 3
+</div>
+
+    
+  </section>
+</body>
+</html>flex
